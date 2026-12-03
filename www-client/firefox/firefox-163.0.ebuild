@@ -773,7 +773,6 @@ src_configure() {
 		--disable-strip \
 		--disable-updater \
 		--enable-negotiateauth \
-		--enable-new-pass-manager \
 		--enable-official-branding \
 		--enable-packed-relative-relocs \
 		--enable-release \
