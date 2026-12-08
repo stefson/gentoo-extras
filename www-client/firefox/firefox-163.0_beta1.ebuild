@@ -112,7 +112,7 @@ COMMON_DEPEND="${FF_ONLY_DEPEND}
 	dev-libs/expat
 	dev-libs/glib:2
 	dev-libs/libffi:=
-	>=dev-libs/nss-3.134
+	>=dev-libs/nss-3.135
 	>=dev-libs/nspr-4.39
 	media-libs/alsa-lib
 	media-libs/fontconfig
@@ -587,12 +587,13 @@ src_prepare() {
 		rm -v "${WORKDIR}"/firefox-patches/*bgo-967694-musl-prctrl-exception-on-musl.patch || die
 	fi
 
+	rm -v "${WORKDIR}"/firefox-patches/0023-bgo-976592-file-path-include-fstream-gcc-17-fix.patch
+
 	eapply "${WORKDIR}/firefox-patches"
 
 	eapply "${FILESDIR}/"0001-remove-old-libstdc++-workaround-in-icu-gcc-12-fix.patch
 	eapply "${FILESDIR}/"0002-add-arm-to-list-of-mozinline.patch
 	eapply "${FILESDIR}/"0003-drop-rust-lto-flags-to-thin-rework.patch
-	eapply "${FILESDIR}/"0004-fix-missing-include-in-WidgetUtilsGtk.patch
 
 	use wasm-sandbox && eapply "${FILESDIR}/"0001-wasm-fixup-rlbox.patch
 
@@ -787,7 +788,6 @@ src_configure() {
 		--disable-tests \
 		--disable-updater \
 		--enable-negotiateauth \
-		--enable-new-pass-manager \
 		--enable-official-branding \
 		--enable-packed-relative-relocs \
 		--enable-release \
