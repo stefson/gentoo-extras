@@ -3,7 +3,7 @@
 
 EAPI=8
 
-FIREFOX_PATCHSET="firefox-162-patches-01.tar.xz"
+FIREFOX_PATCHSET="firefox-164-patches-01.tar.xz"
 
 LLVM_COMPAT=( 21 22 23 )
 
@@ -126,6 +126,7 @@ COMMON_DEPEND="${FF_ONLY_DEPEND}
 	x11-libs/gdk-pixbuf:2
 	x11-libs/libdrm
 	x11-libs/pango
+	x11-libs/pixman
 	dbus? (
 		sys-apps/dbus
 	)
