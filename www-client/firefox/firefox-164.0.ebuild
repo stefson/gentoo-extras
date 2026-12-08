@@ -126,7 +126,6 @@ COMMON_DEPEND="${FF_ONLY_DEPEND}
 	x11-libs/gdk-pixbuf:2
 	x11-libs/libdrm
 	x11-libs/pango
-	x11-libs/pixman
 	dbus? (
 		sys-apps/dbus
 	)
@@ -787,7 +786,6 @@ src_configure() {
 		--with-system-ffi \
 		--with-system-gbm \
 		--with-system-libdrm \
-		--with-system-pixman \
 		--with-system-nspr \
 		--with-system-nss \
 		--with-system-zlib \
