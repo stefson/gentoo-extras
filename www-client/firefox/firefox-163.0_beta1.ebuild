@@ -3,7 +3,7 @@
 
 EAPI=8
 
-FIREFOX_PATCHSET="firefox-162-patches-01.tar.xz"
+FIREFOX_PATCHSET="firefox-162-patches-02.tar.xz"
 
 LLVM_COMPAT=( 21 22 23 )
 
@@ -588,6 +588,7 @@ src_prepare() {
 	fi
 
 	rm -v "${WORKDIR}"/firefox-patches/0023-bgo-976592-file-path-include-fstream-gcc-17-fix.patch
+	rm -v "${WORKDIR}"/firefox-patches/0029-bmo-2097552-add-missing-include-for-GdkIsWaylandDisplay.patch
 
 	eapply "${WORKDIR}/firefox-patches"
 
