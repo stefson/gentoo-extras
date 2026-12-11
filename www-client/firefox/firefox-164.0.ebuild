@@ -3,7 +3,7 @@
 
 EAPI=8
 
-FIREFOX_PATCHSET="firefox-164-patches-01.tar.xz"
+FIREFOX_PATCHSET="firefox-164-patches-02.tar.xz"
 
 LLVM_COMPAT=( 21 22 23 )
 
@@ -114,7 +114,7 @@ COMMON_DEPEND="${FF_ONLY_DEPEND}
 	dev-libs/glib:2
 	dev-libs/libffi:=
 	>=dev-libs/nss-3.135
-	>=dev-libs/nspr-4.39
+	>=dev-libs/nspr-4.41
 	media-libs/alsa-lib
 	media-libs/fontconfig
 	media-libs/freetype
@@ -579,6 +579,7 @@ src_prepare() {
 	# upstreamed into 164 branch
 	rm -v "${WORKDIR}"/firefox-patches/0016-bgo-910309-dont-link-widevineplugin-to-libgcc_s.patch
 	rm -v "${WORKDIR}"/firefox-patches/0023-bgo-976592-file-path-include-fstream-gcc-17-fix.patch
+	rm -v "${WORKDIR}"/firefox-patches/0028-firefox-162.0-skip-mar-test-without-updater.patch
 #	rm -v "${WORKDIR}"/firefox-patches/
 
 	eapply "${WORKDIR}/firefox-patches"
