@@ -580,6 +580,7 @@ src_prepare() {
 	rm -v "${WORKDIR}"/firefox-patches/0016-bgo-910309-dont-link-widevineplugin-to-libgcc_s.patch
 	rm -v "${WORKDIR}"/firefox-patches/0023-bgo-976592-file-path-include-fstream-gcc-17-fix.patch
 	rm -v "${WORKDIR}"/firefox-patches/0028-firefox-162.0-skip-mar-test-without-updater.patch
+	rm -v "${WORKDIR}"/firefox-patches/0029-bmo-2097552-add-missing-include-for-GdkIsWaylandDisplay.patch
 #	rm -v "${WORKDIR}"/firefox-patches/
 
 	eapply "${WORKDIR}/firefox-patches"
