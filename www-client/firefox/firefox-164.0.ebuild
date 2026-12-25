@@ -3,7 +3,7 @@
 
 EAPI=8
 
-FIREFOX_PATCHSET="firefox-164-patches-03.tar.xz"
+FIREFOX_PATCHSET="firefox-164-patches-04.tar.xz"
 
 LLVM_COMPAT=( 21 22 23 )
 
